@@ -19,6 +19,6 @@ ________________________________________________________________________________
  
     public static void main(String args[]){
     Animal ani = new Dog();    // Dynamic Binding
-     ani.eat();      // will call eat() method of Dog class
+     ani.eat();      // eat() method of Dog class will be invoked
      }
     }  

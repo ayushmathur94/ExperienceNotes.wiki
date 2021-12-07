@@ -1,4 +1,5 @@
-String ab = "08122021";
+
+<code><pre>String ab = "08122021";
 	DateFormat df = new SimpleDateFormat("ddMMyyyy");
 	Date date = df.parse(ab);
 	System.out.println(date);
@@ -9,3 +10,4 @@ String z =	FastDateFormat.getInstance("ddMMyyyy").format(d);
 	//DateUtils.format("ddMMyyyy", d);
 	System.out.println(z);
 	}
+</pre></code>

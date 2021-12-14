@@ -6,3 +6,6 @@
 Whatruns.com
 
 Unminify to unminify javascript files
+
+
+https://medium.com/swlh/the-immutable-strings-and-the-string-pool-25c144fab582

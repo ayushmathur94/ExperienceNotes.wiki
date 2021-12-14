@@ -12,3 +12,6 @@ https://medium.com/swlh/the-immutable-strings-and-the-string-pool-25c144fab582
 
 
 https://stackoverflow.com/questions/22397861/why-is-string-immutable-in-java
+
+
+https://www.geeksforgeeks.org/java-string-is-immutable-what-exactly-is-the-meaning/

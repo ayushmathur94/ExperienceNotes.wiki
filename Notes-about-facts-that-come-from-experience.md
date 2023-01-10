@@ -19,3 +19,14 @@
       The code above creates a Scanner object named  and uses it to read a String and an int. It then closes the Scanner object because there is no 
       more input to read, and prints to stdout using System.out.println(String). So, if our input is:
 
+
+----------------------------------------------------------------------------------------------
+An old question, however, the solution has changed in the interim. Simply use the ```xml tag on modern mark-down implementations.
+
+<pre>
+
+```xml
+your XML here 
+ ```
+</pre>
+
